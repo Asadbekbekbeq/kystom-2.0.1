@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "kystom",
+  "version": "${version}",
+  "name": "Kystom",
+  "description": "Adds bleeding enchantment and three custom weapons.",
+  "authors": ["Kystom"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.kystom.Kystom"],
+    "client": ["com.kystom.client.KystomClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
